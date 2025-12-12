@@ -65,3 +65,7 @@ To get the project running locally, follow these steps:
     *   **UI Implementation (Glassmorphism & Layout):** 2 hours
     *   **Logic & State Management:** 1 hour
     *   **Animations & Polish:** 1 hour
+
+
+## Here is the Pdf which contains all the links
+https://drive.google.com/file/d/1uDmjOf9eWjr3kiAmPSDQmBPPdtiG_yGw/view?usp=sharing
